@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Protección de archivos sensibles
+.env
+.env.*
+respaldos/
+*.log
